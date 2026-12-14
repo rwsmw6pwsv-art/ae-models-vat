@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "kind": "knights",
+  "vertexCount": 432,
+  "textureSize": [
+    432,
+    622
+  ],
+  "fps": 20,
+  "bounds": {
+    "min": [
+      -1.7837973833084106,
+      0,
+      -3.13535213470459
+    ],
+    "max": [
+      1.8176848888397217,
+      4.729167461395264,
+      2.1116201877593994
+    ]
+  },
+  "clips": [
+    {
+      "role": "idle",
+      "name": "HorseALL_Idle",
+      "row": 0,
+      "frames": 173,
+      "loop": true,
+      "duration": 8.649999618530273
+    },
+    {
+      "role": "idle",
+      "name": "HorseALL_Idle3",
+      "row": 173,
+      "frames": 80,
+      "loop": true,
+      "duration": 3.9833333492279053
+    },
+    {
+      "role": "idle",
+      "name": "HorseALL_SlowIdle",
+      "row": 253,
+      "frames": 66,
+      "loop": true,
+      "duration": 3.2833333015441895
+    },
+    {
+      "role": "run",
+      "name": "HorseALL_RunLoop",
+      "row": 319,
+      "frames": 20,
+      "loop": true,
+      "duration": 0.9833333492279053
+    },
+    {
+      "role": "run",
+      "name": "HorseALL_SlowWalk",
+      "row": 339,
+      "frames": 56,
+      "loop": true,
+      "duration": 2.7833333015441895
+    },
+    {
+      "role": "attack",
+      "name": "HorseALL_Attack",
+      "row": 395,
+      "frames": 96,
+      "loop": false,
+      "duration": 4.7833333015441895
+    },
+    {
+      "role": "react",
+      "name": "HorseALL_KnockedBack",
+      "row": 491,
+      "frames": 20,
+      "loop": false,
+      "duration": 0.9833333492279053
+    },
+    {
+      "role": "death",
+      "name": "HorseALL_Dying",
+      "row": 511,
+      "frames": 111,
+      "loop": false,
+      "duration": 5.550000190734863
+    }
+  ]
+}

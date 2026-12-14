@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "kind": "archers",
+  "vertexCount": 294,
+  "textureSize": [
+    294,
+    246
+  ],
+  "fps": 20,
+  "bounds": {
+    "min": [
+      -0.6081910133361816,
+      0,
+      -0.8574997782707214
+    ],
+    "max": [
+      1.3650537729263306,
+      2.0286130905151367,
+      1.264468789100647
+    ]
+  },
+  "clips": [
+    {
+      "role": "idle",
+      "name": "idle",
+      "row": 0,
+      "frames": 20,
+      "loop": true,
+      "duration": 1
+    },
+    {
+      "role": "run",
+      "name": "Running",
+      "row": 20,
+      "frames": 13,
+      "loop": true,
+      "duration": 0.6666666865348816
+    },
+    {
+      "role": "run",
+      "name": "Walking",
+      "row": 33,
+      "frames": 21,
+      "loop": true,
+      "duration": 1.066666603088379
+    },
+    {
+      "role": "attack",
+      "name": "Archery_Shot",
+      "row": 54,
+      "frames": 100,
+      "loop": false,
+      "duration": 5
+    },
+    {
+      "role": "react",
+      "name": "Hit_Reaction",
+      "row": 154,
+      "frames": 33,
+      "loop": false,
+      "duration": 1.6333333253860474
+    },
+    {
+      "role": "death",
+      "name": "Dead",
+      "row": 187,
+      "frames": 59,
+      "loop": false,
+      "duration": 2.9666666984558105
+    }
+  ]
+}

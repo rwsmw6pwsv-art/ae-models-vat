@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "kind": "warriors",
+  "vertexCount": 205,
+  "textureSize": [
+    205,
+    269
+  ],
+  "fps": 20,
+  "bounds": {
+    "min": [
+      -0.837461531162262,
+      0,
+      -1.0674875974655151
+    ],
+    "max": [
+      0.8368973135948181,
+      2.304530382156372,
+      1.1430144309997559
+    ]
+  },
+  "clips": [
+    {
+      "role": "idle",
+      "name": "Idle_11",
+      "row": 0,
+      "frames": 39,
+      "loop": true,
+      "duration": 1.9333332777023315
+    },
+    {
+      "role": "idle",
+      "name": "Combat_Stance",
+      "row": 39,
+      "frames": 34,
+      "loop": true,
+      "duration": 1.7000000476837158
+    },
+    {
+      "role": "run",
+      "name": "Running",
+      "row": 73,
+      "frames": 13,
+      "loop": true,
+      "duration": 0.6666666865348816
+    },
+    {
+      "role": "run",
+      "name": "Walking",
+      "row": 86,
+      "frames": 21,
+      "loop": true,
+      "duration": 1.0666667222976685
+    },
+    {
+      "role": "attack",
+      "name": "Right_Hand_Sword_Slash",
+      "row": 107,
+      "frames": 31,
+      "loop": false,
+      "duration": 1.5333333015441895
+    },
+    {
+      "role": "react",
+      "name": "Hit_Reaction",
+      "row": 138,
+      "frames": 33,
+      "loop": false,
+      "duration": 1.6333333253860474
+    },
+    {
+      "role": "death",
+      "name": "Dead",
+      "row": 171,
+      "frames": 60,
+      "loop": false,
+      "duration": 3
+    },
+    {
+      "role": "block",
+      "name": "Sword_Parry",
+      "row": 231,
+      "frames": 38,
+      "loop": true,
+      "duration": 1.899999976158142
+    }
+  ]
+}
