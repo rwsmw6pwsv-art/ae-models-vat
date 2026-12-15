@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "kind": "warriors",
+  "cell": 64,
+  "cols": 8,
+  "rows": 7,
+  "elevationDeg": 20,
+  "worldWidth": 2.3453212998708053,
+  "worldHeight": 2.3453212998708053,
+  "pivot": {
+    "u": 0.5,
+    "v": 0.11640716490943077
+  },
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 1
+    },
+    "run": {
+      "row": 1,
+      "frames": 4
+    },
+    "attack": {
+      "row": 5,
+      "frames": 2,
+      "contact": 0.4043478344699162
+    }
+  }
+}

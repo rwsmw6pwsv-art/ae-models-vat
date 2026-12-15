@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "kind": "archers",
+  "cell": 64,
+  "cols": 8,
+  "rows": 7,
+  "elevationDeg": 20,
+  "worldWidth": 2.758334230336826,
+  "worldHeight": 2.758334230336826,
+  "pivot": {
+    "u": 0.5,
+    "v": 0.10242087451452596
+  },
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 1
+    },
+    "run": {
+      "row": 1,
+      "frames": 4
+    },
+    "attack": {
+      "row": 5,
+      "frames": 2,
+      "contact": 0.38
+    }
+  }
+}
